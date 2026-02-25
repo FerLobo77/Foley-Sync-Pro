@@ -1,0 +1,5 @@
+{
+  "name": "Foley Sync Pro",
+  "description": "An AI-powered web application to assist foley artists by analyzing video, identifying sound events, and providing synchronized visual cues for recording. This tool helps streamline the foley workflow for film and media production.",
+  "requestFramePermissions": []
+}
